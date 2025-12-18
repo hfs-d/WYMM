@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Kamu ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #ff758c, #ff7eb3);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 30px 20px;
+      width: 90%;
+      max-width: 360px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border-radius: 25px;
+      border: none;
+      font-size: 16px;
+      background: white;
+      color: #ff4f7b;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .surprise {
+      display: none;
+      margin-top: 20px;
+      animation: fade 1.5s ease;
+    }
+
+    @keyframes fade {
+      from {opacity: 0; transform: scale(0.9);}
+      to {opacity: 1; transform: scale(1);}
+    }
+
+    .heart {
+      font-size: 40px;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0%,100% {transform: scale(1);}
+      50% {transform: scale(1.2);}
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Hai Sayang ❤️</h1>
+  <p>
+    Dari pertama aku mengenalmu,<br>
+    aku tahu kamu adalah orang yang selalu aku tunggu.
+  </p>
+
+  <button onclick="startSurprise()">Klik pelan-pelan ya 🤍</button>
+
+  <div class="surprise" id="surprise">
+    <p>
+      Aku ingin menghabiskan setiap<br>
+      tawa, air mata, dan sisa hidupku bersamamu.
+    </p>
+    <div class="heart">💍</div>
+    <h2>Maukah kamu menikah denganku?</h2>
+  </div>
+</div>
+
+<audio id="music" loop>
+  <source src="a-thousand-years.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  function startSurprise() {
+    document.getElementById("surprise").style.display = "block";
+    document.getElementById("music").play();
+  }
+</script>
+
+</body>
+</html>
